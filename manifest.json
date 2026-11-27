@@ -1,0 +1,11 @@
+{
+	"id": "ai-tag-consolidator",
+	"name": "AI Tag Consolidator",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.4",
+	"description": "Find near-duplicate tags like #idea and #ideas or #to-do and #todo, review each group, and merge them across your vault. Optional AI pass, with undo.",
+	"author": "Brian Zucker",
+	"authorUrl": "https://github.com/bzucker4",
+	"fundingUrl": "https://github.com/sponsors/bzucker4",
+	"isDesktopOnly": false
+}
